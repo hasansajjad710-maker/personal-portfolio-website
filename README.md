@@ -27,7 +27,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Summary: `feature/*` branch from `develo
 Then Settings > Pages > Source: GitHub Actions. Add the other two members as collaborators.
 
 ## Live site
-https://hasansajjad710-maker.github.io/personal-portfolio-website/
+[https://hasansajjad710-maker.github.io/personal-portfolio-website/](https://hasansajjad710-maker.github.io/personal-portfolio-website/)
 
 ## Docs
 Wireframes, conflict exercise, report outline, issue list and credits are in `docs/`.
