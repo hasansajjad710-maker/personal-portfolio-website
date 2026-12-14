@@ -22,12 +22,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Summary: `feature/*` branch from `develo
 
 ## Setup
 ```
-./setup-git.sh 2601780-afk personal-portfolio
+./setup-git.sh hasansajjad710-maker personal-portfolio-website
 ```
 Then Settings > Pages > Source: GitHub Actions. Add the other two members as collaborators.
 
 ## Live site
-https://2601780-afk.github.io/personal-portfolio/
+https://hasansajjad710-maker.github.io/personal-portfolio-website/
 
 ## Docs
 Wireframes, conflict exercise, report outline, issue list and credits are in `docs/`.
