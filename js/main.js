@@ -86,9 +86,11 @@ MEMBERS.forEach(m => {
 const cg = document.getElementById("contact-grid");
 MEMBERS.forEach(m => {
   const c = el("article", "contact-row");
-  c.append(mono(m.name), el("h3", "", m.name));
-  if (m.email) c.appendChild(link(m.email, "mailto:" + m.email));
-  if (m.github) c.appendChild(link("GitHub", m.github, true));
+  const info = el("div", "contact-info");
+  info.appendChild(el("h3", "", m.name));
+  if (m.email) info.appendChild(link(m.email, "mailto:" + m.email));
+  if (m.github) info.appendChild(link("GitHub", m.github, true));
+  c.append(mono(m.name), info);
   cg.appendChild(c);
 });
 
