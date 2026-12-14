@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group 1 | Personal Portfolio</title>
+<meta name="description" content="Portfolio of Group 1, CS-181L Application of ICT Lab.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="logo">Group 1</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle" aria-label="Toggle dark mode">&#9790;</button>
+  </nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <p class="eyebrow">CS-181L Application of ICT Lab</p>
+    <h1>Personal Portfolio</h1>
+    <p class="lead">Three students, one shared repository, built with Git and GitHub from the first commit.</p>
+    <a class="btn" href="#projects">See our work</a>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>We are first-semester students building a professional online presence to show our skills and projects to employers and universities. This site was developed on feature branches, reviewed through pull requests and published on GitHub Pages.</p>
+    <div class="grid" id="member-grid"></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid" id="project-grid"></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div id="skills-wrap"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="grid" id="contact-grid"></div>
+  </section>
+</main>
+<footer><p>&copy; <span id="year"></span> Group 1. Only information members agreed to share is published.</p></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
