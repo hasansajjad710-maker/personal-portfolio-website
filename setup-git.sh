@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Usage: ./setup-git.sh <github-username> [repo-name]
-# Example: ./setup-git.sh 2601780-afk personal-portfolio
+# Example: ./setup-git.sh hasansajjad710-maker personal-portfolio-website
 set -e
 USER_NAME="${1:?Usage: ./setup-git.sh <github-username> [repo-name]}"
 REPO="${2:-portfolio-website}"

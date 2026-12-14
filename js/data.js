@@ -8,5 +8,5 @@ const MEMBERS = [
   { name: "Muhammad Hasan Sajjad", roll: "2601780", skills: ["HTML", "CSS"], email: "2601780@students.au.edu.pk" }
 ];
 const PROJECTS = [
-  { title: "Personal Portfolio Website", owners: "Tahir Hussain, Haider Ali, Muhammad Hasan Sajjad", description: "A responsive portfolio built with HTML, CSS and JavaScript, developed with GitHub branches and pull requests and hosted on GitHub Pages.", tags: ["JavaScript", "Git", "HTML", "CSS"], url: "https://github.com/2601780-afk/personal-portfolio" }
+  { title: "Personal Portfolio Website", owners: "Tahir Hussain, Haider Ali, Muhammad Hasan Sajjad", description: "A responsive portfolio built with HTML, CSS and JavaScript, developed with GitHub branches and pull requests and hosted on GitHub Pages.", tags: ["JavaScript", "Git", "HTML", "CSS"], url: "https://github.com/hasansajjad710-maker/personal-portfolio-website" }
 ];
